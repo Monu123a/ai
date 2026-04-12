@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+scikit-learn
+pandas
+numpy
+nltk
+langchain
+langchain-groq
+langchain-core
+python-dotenv
+python-multipart
+beautifulsoup4
+requests
+reportlab
+joblib
